@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EvoNote.App/EvoNote.App.csproj" />
+  <Project Path="EvoNote.Core/EvoNote.Core.csproj" />
+  <Project Path="EvoNote.Infrastructure/EvoNote.Infrastructure.csproj" />
+  <Project Path="EvoNote.Tests/EvoNote.Tests.csproj" />
+</Solution>

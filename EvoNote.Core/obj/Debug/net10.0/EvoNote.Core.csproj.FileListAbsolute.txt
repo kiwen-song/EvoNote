@@ -1,0 +1,11 @@
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\bin\Debug\net10.0\EvoNote.Core.deps.json
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\bin\Debug\net10.0\EvoNote.Core.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\bin\Debug\net10.0\EvoNote.Core.pdb
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.AssemblyInfoInputs.cache
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.AssemblyInfo.cs
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.csproj.CoreCompileInputs.cache
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\refint\EvoNote.Core.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\EvoNote.Core.pdb
+D:\CodeSpace\vibes\EvoNote\EvoNote.Core\obj\Debug\net10.0\ref\EvoNote.Core.dll

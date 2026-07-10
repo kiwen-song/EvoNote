@@ -1,0 +1,15 @@
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.csproj.AssemblyReference.cache
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.AssemblyInfoInputs.cache
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.AssemblyInfo.cs
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.csproj.CoreCompileInputs.cache
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\bin\Debug\net10.0\EvoNote.Infrastructure.deps.json
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\bin\Debug\net10.0\EvoNote.Infrastructure.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\bin\Debug\net10.0\EvoNote.Infrastructure.pdb
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\bin\Debug\net10.0\EvoNote.Core.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\bin\Debug\net10.0\EvoNote.Core.pdb
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote..C8A04FAE.Up2Date
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\refint\EvoNote.Infrastructure.dll
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\EvoNote.Infrastructure.pdb
+D:\CodeSpace\vibes\EvoNote\EvoNote.Infrastructure\obj\Debug\net10.0\ref\EvoNote.Infrastructure.dll
